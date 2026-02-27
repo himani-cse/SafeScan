@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SafeScan – Intelligent Mobile Permission Risk Analyzer
 
 ## Overview
@@ -27,3 +28,7 @@ python main.py
 
 ## Demo Video
 https://drive.google.com/file/d/1dc1sc4TKb_hrVPk0D2Omqm8aqrDluB9k/view?usp=drive_link
+=======
+# SafeScan
+SafeScan – Detects risky permissions and generates app safety reports
+>>>>>>> 380451ee7e78b2f10050e7d08df0d01ec2f6d0dc
